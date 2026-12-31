@@ -66,10 +66,10 @@
 
 [下载安卓版](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.3)
 
-### Windows v1.1.4（2026-12-31）
+### Windows v1.1.5（2026-12-31）
 
-1. 修复 Win10 点击穿透无法操作
-2. 修复托盘右键菜单中文乱码
-3. 检查更新多通道代理，下载不再超时
+1. 启动路径回退稳定行为，修复卡死
+2. 托盘右键菜单自绘，中文不再方框
+3. 悬停说明暂时停用
 
-[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.4)
+[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.5)
