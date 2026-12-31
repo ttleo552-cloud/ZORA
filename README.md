@@ -67,10 +67,11 @@
 
 [下载安卓版](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4)
 
-### Windows v1.1.5（2026-12-31）
+### Windows v1.1.6（2027-01-01）
 
-1. 启动路径回退稳定行为，修复卡死
-2. 托盘右键菜单自绘，中文不再方框
-3. 悬停说明暂时停用
+1. 高分屏拖窗边与指针 1:1 跟随（150%/200% 缩放修正）
+2. 托盘/右键菜单高度按实际行数，最后一行不再被裁
+3. 列表滚动更顺；音量/进度支持滚轮，托盘右键再点关闭、中键播放/暂停
+4. 各页标题与空态统一，性能模式动效关得更干净
 
-[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.5)
+[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.6)
