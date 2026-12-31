@@ -66,10 +66,10 @@
 
 [下载安卓版](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.3)
 
-### Windows v1.1.3（2026-12-31）
+### Windows v1.1.4（2026-12-31）
 
-1. 修复一进去就卡死，悬停说明换轻量实现
-2. 托盘与热键延后加载，首屏先出来
-3. 界面卡住自动记录诊断日志
+1. 修复 Win10 点击穿透无法操作
+2. 修复托盘右键菜单中文乱码
+3. 检查更新多通道代理，下载不再超时
 
-[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.3)
+[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.4)
