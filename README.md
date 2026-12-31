@@ -66,12 +66,10 @@
 
 [下载安卓版](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.3)
 
-### Windows v1.1.2（2026-12-31）
+### Windows v1.1.3（2026-12-31）
 
-1. 全应用图标悬停说明补齐，右键菜单统一外观与动画
-2. 修复高分屏缩放下菜单探出屏幕边缘
-3. 纯白主题强调色小字对比度提升
-4. 页面切换、抽屉、胶囊、提示条动画统一，性能模式全关
-5. 音量图标可点静音恢复，托盘菜单显示当前歌曲
+1. 修复一进去就卡死，悬停说明换轻量实现
+2. 托盘与热键延后加载，首屏先出来
+3. 界面卡住自动记录诊断日志
 
-[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.2)
+[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.3)
