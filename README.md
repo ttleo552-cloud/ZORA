@@ -66,10 +66,12 @@
 
 [下载安卓版](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.3)
 
-### Windows v1.1.1（2026-12-31）
+### Windows v1.1.2（2026-12-31）
 
-1. 修复应用内更新下载不了：正确读取系统代理，接口限流时自动切换备用通道
-2. 更新下载带进度、速度、取消与断点续传，失败显示真实原因
-3. 鼠标动效与滑动顺滑优化，光标反馈补齐
+1. 全应用图标悬停说明补齐，右键菜单统一外观与动画
+2. 修复高分屏缩放下菜单探出屏幕边缘
+3. 纯白主题强调色小字对比度提升
+4. 页面切换、抽屉、胶囊、提示条动画统一，性能模式全关
+5. 音量图标可点静音恢复，托盘菜单显示当前歌曲
 
-[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.1)
+[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.2)
