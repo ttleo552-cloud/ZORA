@@ -9,11 +9,11 @@
 主流音乐平台聚合播放器，Android / Windows / iOS 三端，同一套操作逻辑，各自贴合平台习惯
 
 [![Android v3.1.4](https://img.shields.io/badge/Android-v3.1.4-FF2D55?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4)
-[![Windows v1.1.8](https://img.shields.io/badge/Windows-v1.1.8-2D7DFF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.8)
+[![Windows v1.1.9](https://img.shields.io/badge/Windows-v1.1.9-2D7DFF?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.9)
 ![iOS 0.3.2 开发中](https://img.shields.io/badge/iOS-0.3.2%20%E5%BC%80%E5%8F%91%E4%B8%AD-FF9F0A?style=for-the-badge&logo=apple&logoColor=white)
 [![Downloads](https://img.shields.io/github/downloads/ttleo552-cloud/ZORA/total?style=for-the-badge&color=7c3aed&label=%E4%B8%8B%E8%BD%BD%E9%87%8F)](https://github.com/ttleo552-cloud/ZORA/releases)
 
-[**⬇ 下载 Android 版 v3.1.4**](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4)　·　[**⬇ 下载 Windows 版 v1.1.8**](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.8)
+[**⬇ 下载 Android 版 v3.1.4**](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4)　·　[**⬇ 下载 Windows 版 v1.1.9**](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.9)
 
 > 本仓库**只发布安装包，不提供源码**。iOS 版在私有仓库开发中（0.3.2），暂不提供公开下载。
 
@@ -24,7 +24,7 @@
 | 端 | 最新版本 | 状态 | 下载 |
 |---|---|---|---|
 | **Android** | **v3.1.4** | 正式版 | [APK 下载](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4)（`v*` 标签，应用内升级认此通道） |
-| **Windows** | **v1.1.8** | 正式包 | [zip 下载](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.8)（`win-v*` 标签，解压即用） |
+| **Windows** | **v1.1.9** | 正式包 | [zip 下载](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.9)（`win-v*` 标签，解压即用） |
 | **iOS / iPadOS** | **0.3.2** | 开发中（私有仓库） | 暂不公开下载，真机验证中 |
 
 安卓与 Windows 同仓发布、标签隔离：安卓 `v*`、Windows `win-v*`（预发布标记），互不干扰，应用内升级只认自己平台的包，安卓的「最新版」不会被 Windows 包误认。
@@ -48,7 +48,7 @@
 | 平台 | 下载 | 安装 |
 |---|---|---|
 | **Android** | [v3.1.4 APK](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4) | 下载后直接安装，覆盖升级保留数据 |
-| **Windows** | [v1.1.8 zip](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.8) | 解压到**新文件夹**，双击 `ZORA.exe`，无需单独安装 Java |
+| **Windows** | [v1.1.9 zip](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.9) | 解压到**新文件夹**，双击 `ZORA.exe`，无需单独安装 Java |
 | **iOS** | 私有仓库开发中 | 暂不公开下载 |
 
 > Windows 更新时请先关闭旧版、解压到新文件夹，不要覆盖正在运行的旧文件夹。
@@ -63,15 +63,15 @@
 
 [下载 Android 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/v3.1.4)
 
-### Windows v1.1.8
+### Windows v1.1.9
 
-1. 启动与内存优化：堆上限与回收调优，中文文件名在 Win10 不再乱码；
-2. 封面缓存按字节封顶并淘汰最旧，大图复用不重复下载解码；
-3. 200% 缩放下窗口尺寸 / 位置可正常恢复；
-4. Ctrl+1~8 切页、Ctrl+, 设置、F11 最大化；托盘悬停显示版本与播放状态；
-5. 检查更新多通道加速与静默检查节流。
+1. 播放列表面板置顶修复：不再被主页卡片压住，点面板外或按 Esc 收起；
+2. 主页「每日推荐」：登录 QQ音乐 / 网易云拉取账号自己的真实每日歌单，未登录如实提示；
+3. 全局去掉点击后的红色选中框，按压反馈与输入光标保留；
+4. 底栏新增音质选择并记住（下一首生效），整排按钮打磨；
+5. 主页点搜索框直达搜索页并聚焦输入框。
 
-[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.8)
+[下载 Windows 版](https://github.com/ttleo552-cloud/ZORA/releases/tag/win-v1.1.9)
 
 ### iOS 0.3.2（开发中，私有仓库）
 
@@ -99,6 +99,6 @@
 
 **ZØRA** · 聚合音乐，一处听遍
 
-Android v3.1.4 · Windows v1.1.8 · iOS 0.3.2（开发中）
+Android v3.1.4 · Windows v1.1.9 · iOS 0.3.2（开发中）
 
 </div>
